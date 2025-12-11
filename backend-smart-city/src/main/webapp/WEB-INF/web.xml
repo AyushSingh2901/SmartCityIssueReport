@@ -1,0 +1,78 @@
+<web-app xmlns="https://jakarta.ee/xml/ns/jakartaee"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="https://jakarta.ee/xml/ns/jakartaee
+         https://jakarta.ee/xml/ns/jakartaee/web-app_6_0.xsd"
+         version="6.0">
+
+    <!-- ✅ Health Check API -->
+    <servlet>
+        <servlet-name>HealthCheck</servlet-name>
+        <servlet-class>com.smartcity.servlets.HealthCheckServlet</servlet-class>
+    </servlet>
+
+    <servlet-mapping>
+        <servlet-name>HealthCheck</servlet-name>
+        <url-pattern>/api/health</url-pattern>
+    </servlet-mapping>
+
+    <!-- ✅ Add Issue API (POST) -->
+    <servlet>
+        <servlet-name>AddIssue</servlet-name>
+        <servlet-class>com.smartcity.servlets.AddIssueServlet</servlet-class>
+    </servlet>
+
+    <servlet-mapping>
+        <servlet-name>AddIssue</servlet-name>
+        <url-pattern>/api/issues</url-pattern>
+    </servlet-mapping>
+
+    <!-- ✅ Get All Issues API (GET) -->
+    <servlet>
+        <servlet-name>GetIssues</servlet-name>
+        <servlet-class>com.smartcity.servlets.GetIssuesServlet</servlet-class>
+    </servlet>
+
+    <servlet-mapping>
+        <servlet-name>GetIssues</servlet-name>
+        <url-pattern>/api/issues/all</url-pattern>
+    </servlet-mapping>
+
+    <!-- ✅ Update Issue Status API (PUT) -->
+    <servlet>
+        <servlet-name>UpdateIssueStatus</servlet-name>
+        <servlet-class>com.smartcity.servlets.UpdateIssueStatusServlet</servlet-class>
+    </servlet>
+
+    <servlet-mapping>
+        <servlet-name>UpdateIssueStatus</servlet-name>
+        <url-pattern>/api/issues/status</url-pattern>
+    </servlet-mapping>
+<!-- ✅ Admin Login -->
+<servlet>
+    <servlet-name>AdminLogin</servlet-name>
+    <servlet-class>com.smartcity.servlets.AdminLoginServlet</servlet-class>
+</servlet>
+
+<servlet-mapping>
+    <servlet-name>AdminLogin</servlet-name>
+    <url-pattern>/api/admin/login</url-pattern>
+</servlet-mapping>
+<!-- ✅ Delete Issue API (ADMIN ONLY) -->
+<servlet>
+    <servlet-name>DeleteIssue</servlet-name>
+    <servlet-class>com.smartcity.servlets.DeleteIssueServlet</servlet-class>
+</servlet>
+
+<servlet-mapping>
+    <servlet-name>DeleteIssue</servlet-name>
+    <url-pattern>/api/issues/delete</url-pattern>
+</servlet-mapping>
+
+
+
+    <!-- ✅ Firebase Initialization Listener -->
+    <listener>
+        <listener-class>com.smartcity.config.FirebaseConfig</listener-class>
+    </listener>
+
+</web-app>
