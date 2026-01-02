@@ -4,15 +4,23 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="e58c5a8b-1e97-4928-bd0d-a8f16bf01526" name="Changes" comment="" />
+    <list default="true" id="e58c5a8b-1e97-4928-bd0d-a8f16bf01526" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend-smart-city/src/main/resources/serviceAccountKey.json" beforeDir="false" afterPath="$PROJECT_DIR$/backend-smart-city/src/main/resources/serviceAccountKey.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend-smart-city/target/classes/com/smartcity/servlets/UpdateIssueStatusServlet.class" beforeDir="false" afterPath="$PROJECT_DIR$/backend-smart-city/target/classes/com/smartcity/servlets/UpdateIssueStatusServlet.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend-smart-city/target/classes/serviceAccountKey.json" beforeDir="false" afterPath="$PROJECT_DIR$/backend-smart-city/target/classes/serviceAccountKey.json" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
     <option name="LAST_RESOLUTION" value="IGNORE" />
   </component>
-  <component name="ProjectColorInfo"><![CDATA[{
-  "associatedIndex": 4
-}]]></component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 4
+}</component>
   <component name="ProjectId" id="36eKavSDFF7E37RT7FyJbosuy2K" />
   <component name="ProjectViewState">
     <option name="hideEmptyMiddlePackages" value="true" />
@@ -20,11 +28,15 @@
   </component>
   <component name="PropertiesComponent"><![CDATA[{
   "keyToString": {
+    "Maven.backend-smart-city [clean].executor": "Run",
+    "Maven.backend-smart-city [compile].executor": "Run",
     "Maven.backend-smart-city [org.apache.maven.plugins:maven-clean-plugin:3.2.0:clean].executor": "Run",
     "Maven.backend-smart-city [org.eclipse.jetty:jetty-maven-plugin:11.0.20:run].executor": "Run",
     "ModuleVcsDetector.initialDetectionPerformed": "true",
     "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
     "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "git-widget-placeholder": "main",
     "ignore.virus.scanning.warn.message": "true",
     "kotlin-language-version-configured": "true",
     "last_opened_file_path": "D:/SmartCityBackend",
@@ -43,6 +55,7 @@
     <attachedChunks>
       <set>
         <option value="bundled-jdk-30f59d01ecdd-cffe25b9f5b3-intellij.indexing.shared.core-IU-253.28294.334" />
+        <option value="bundled-js-predefined-d6986cc7102b-c7e53b3be11b-JavaScript-IU-253.28294.334" />
       </set>
     </attachedChunks>
   </component>
@@ -54,6 +67,9 @@
       <option name="presentableId" value="Default" />
       <updated>1765361666583</updated>
       <workItem from="1765361675732" duration="6539000" />
+      <workItem from="1765440940934" duration="741000" />
+      <workItem from="1765512212046" duration="2290000" />
+      <workItem from="1766771119045" duration="793000" />
     </task>
     <servers />
   </component>
