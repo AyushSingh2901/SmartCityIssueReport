@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="400dp"
+    android:height="200dp"
+    android:viewportWidth="400"
+    android:viewportHeight="200">
+
+    <!-- Building 1 -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M50,80 L50,200 L100,200 L100,80 Z"/>
+
+    <!-- Building 2 -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M120,60 L120,200 L180,200 L180,60 Z"/>
+
+    <!-- Building 3 -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M200,40 L200,200 L270,200 L270,40 Z"/>
+
+    <!-- Building 4 -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M290,70 L290,200 L340,200 L340,70 Z"/>
+
+    <!-- Building 5 -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M360,90 L360,200 L400,200 L400,90 Z"/>
+
+    <!-- Windows on buildings -->
+    <path
+        android:fillColor="#667eea"
+        android:pathData="M60,100 L60,110 L70,110 L70,100 Z M80,100 L80,110 L90,110 L90,100 Z M60,120 L60,130 L70,130 L70,120 Z M80,120 L80,130 L90,130 L90,120 Z"/>
+</vector>

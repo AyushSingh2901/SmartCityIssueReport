@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "330262897838",
+    "project_id": "smartcityissuereporting",
+    "storage_bucket": "smartcityissuereporting.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:330262897838:android:2e3bdb34f6db0bd1d1f93f",
+        "android_client_info": {
+          "package_name": "com.example.smartcityissuereporting"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBAFZRfVcSk6-MTSBoBWMcx7p8T50WGyZY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
